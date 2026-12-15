@@ -37,7 +37,7 @@ const helmet = require('helmet');
 const session = require('express-session');
 const db = require('./db/database');
 const SqliteStore = require('better-sqlite3-session-store')(session);
-const rateLimit = require('express-rate-limit');
+const { rateLimit } = require('express-rate-limit');
 
 // Create Express app
 const app = express();
